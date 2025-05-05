@@ -1,5 +1,5 @@
 # Beta Opaque Leaves
-![crafting-grid (5)](https://github.com/user-attachments/assets/2465506d-7b35-4853-b767-f51c5b236039)
+![Crafting recipe for the Beta Opaque Leaves](https://github.com/user-attachments/assets/2465506d-7b35-4853-b767-f51c5b236039)
 
 Crafted from 4 Beta Leaves surrounding a Beta Cloth. You get 4 Beta Opaque Leaves this way.
 
@@ -10,7 +10,7 @@ After crafted, they can't be turned back into Beta Leaves.
 Despite being fully opaque, they work like regular leaves. They do not block light, they do not permeate redstone signals, and they count as a transparent block. Any mobs that can see through leaves can see through them as well, so keep that in mind.
 
 # Beta Snowy Grass Block
-![crafting-grid (6)](https://github.com/user-attachments/assets/f235898f-9b5e-4372-b022-a2340e2571db)
+![Crafting recipe for the Beta Snowy Grass Block](https://github.com/user-attachments/assets/f235898f-9b5e-4372-b022-a2340e2571db)
 
 Crafted from a Beta Grass Block and a snowball.
 
