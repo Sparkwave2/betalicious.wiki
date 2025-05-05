@@ -1,0 +1,7 @@
+The Time Machine is a handheld item that can be **right clicked** on any compatible block to convert it to its Beta version.
+
+Some blocks can still use their own alternate crafting methods that use already present Beta blocks in the recipes, for example smelting Beta Sand to obtain Beta Glass. Also, blocks need to be placed down for the Time Machine to convert them, meaning for some blocks you need to have Silk Touch or be happy with their initial placement.
+
+The Time Machine can be crafted from an **ender eye** surrounded by **4 iron ingots**. One Time Machine lasts for 64 uses. Invalid uses do not consume durability.
+
+If the Rose Bush is right clicked, instead of the usual error it will tell the user to use it on a Poppy instead, since that results in a Beta Rose.
