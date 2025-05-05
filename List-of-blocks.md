@@ -61,5 +61,5 @@ Unless otherwise specified, all blocks function exactly like their modern counte
 # Special blocks
 | Name                      | Method of obtaining                   | Notes                                                                        |
 |---------------------------|---------------------------------------|------------------------------------------------------------------------------|
-| Beta Opaque Leaves        | Craft Beta Leaves with a Beta Cloth   | Cosmetically opaque, but still considered transparent by the game.           |
-| Beta Snowy Grass Block    | Craft Beta Grass Block with a snowball| Treated like snow for spawning and grass otherwise, makes snow sounds.       |
+| [Beta Opaque Leaves](https://github.com/Sparkwave2/betalicious/wiki/Special-blocks#beta-opaque-leaves)        | Craft Beta Leaves with a Beta Cloth   | Cosmetically opaque, but still considered transparent by the game.           |
+| [Beta Snowy Grass Block](https://github.com/Sparkwave2/betalicious/wiki/Special-blocks#beta-snowy-grass-block)    | Craft Beta Grass Block with a snowball| Treated like snow for spawning and grass otherwise, makes snow sounds.       |
